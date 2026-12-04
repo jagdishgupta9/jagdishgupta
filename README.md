@@ -1,4 +1,3 @@
-# jagdishgupta
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
@@ -103,7 +102,7 @@ const Jagdish = {
 <h2 align="center">✦ MY ROADMAP ✦</h2>
 
 ```diff
-+ ✅ Web Dev Fundamentals     → HTML • CSS • JS basics
++ ✅ Web Dev Fundamentals → HTML • CSS • JS basics,Python
 + ✅ AI Tools & Prompt Engineering
 ! 🔄 Responsible AI & Hallucination Research
 ! 🔄 Building a stronger portfolio on GitHub
