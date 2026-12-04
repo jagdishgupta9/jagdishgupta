@@ -1,4 +1,5 @@
-# jagdishguptaconst jagdish = {
+# jagdishgupta
+const jagdish = {
   name:       "Jagdish Gupta",
   handle:     "@jagdishgupta9",
   role:       "CSE Student | Aspiring Software Developer 💻",
