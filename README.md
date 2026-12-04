@@ -26,15 +26,15 @@
 </div>
 
 ```js
-const jagdish = {
-  name:       "Jagdish Gupta",
-  handle:     "@jagdishgupta9",
-  role:       "CSE Student | Aspiring Software Developer 💻",
-  studying:   "B.Tech CSE (2026–30) @ ITM Skills University",
-  location:   "Mumbai, Maharashtra, India 🇮🇳",
-  currently:  ["Web Development", "AI Tools & Prompt Engineering", "Responsible AI"],
-  funFact:    "I investigate why AI hallucinates — and build a recipe finder on the side 🍲",
-  lookingFor: "Projects, internships & people to build cool things with 🤝"
+const Jagdish = {
+  Name:       "Jagdish Gupta",
+  Handle:     "@jagdishgupta9",
+  Role:       "CSE Student | Aspiring Software Developer 💻",
+  Studying:   "B.Tech CSE (2026–30) @ ITM Skills University",
+  Location:   "Mumbai, Maharashtra, India 🇮🇳",
+  Currently:  "Web Development", "AI Tools & Prompt Engineering", "Responsible AI",
+  FunFact:    "I investigate why AI hallucinates — and build a recipe finder on the side 🍲",
+  Looking For:"Projects, internships & people to build cool things with 🤝"
 };
 ```
 
@@ -96,17 +96,6 @@ const jagdish = {
 <br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=jagdishgupta9&bg_color=0d1117&color=00f5d4&line=9b5de5&point=f15bb5&area=true&area_color=9b5de5&hide_border=true&title_color=00f5d4" alt="activity graph" width="95%"/>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════ TROPHIES ═══════════════ -->
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=jagdishgupta9&theme=nord&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies"/>
-
-</div>
 
 <br/>
 
